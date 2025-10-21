@@ -1,9 +1,0 @@
-package com.example.demospring;
-
-import lombok.RequiredArgsConstructor;
-
-@RequiredArgsConstructor
-public class TestLombok {
-    private final String name;
-}
-
